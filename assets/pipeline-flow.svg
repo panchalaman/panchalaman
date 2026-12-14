@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-label="Production Data Pipeline and Data Modelling Animation">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF3621"/>
+      <stop offset="100%" stop-color="#FF7A45"/>
+    </linearGradient>
+    <filter id="glowOrange" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowGreen" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="1" y="1" width="878" height="278" rx="14" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="878" height="278" rx="14" fill="url(#grid)"/>
+
+  <!-- Top Header Bar -->
+  <rect x="1" y="1" width="878" height="38" rx="14" fill="#161b22"/>
+  <rect x="1" y="24" width="878" height="15" fill="#161b22"/>
+  <line x1="1" y1="39" x2="879" y2="39" stroke="#30363d" stroke-width="1"/>
+  <circle cx="22" cy="20" r="5" fill="#FF5F56"/>
+  <circle cx="38" cy="20" r="5" fill="#FFBD2E"/>
+  <circle cx="54" cy="20" r="5" fill="#27C93F"/>
+  <text x="74" y="24" fill="#e6edf3" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="12" font-weight="bold">PRODUCTION DATA PIPELINE &amp; DATA MODELLING</text>
+
+  <!-- Live Pulse Indicator -->
+  <circle cx="758" cy="20" r="4" fill="#22C55E">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="769" y="24" fill="#8b949e" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="11">PROD · 5s LOOP</text>
+
+  <!-- Highlight Zone: Where I Come Into Play -->
+  <rect x="228" y="54" width="424" height="168" rx="12" fill="#FF3621" fill-opacity="0.06" stroke="#FF3621" stroke-width="1.5" stroke-dasharray="6 4">
+    <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="352" y="45" width="176" height="20" rx="10" fill="url(#accentGrad)"/>
+  <text x="440" y="59" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="bold">WHERE I COME INTO PLAY</text>
+
+  <!-- Connector Paths -->
+  <path d="M 186 142 L 246 142" fill="none" stroke="#475569" stroke-width="2.5" stroke-dasharray="5 5">
+    <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 426 142 L 454 142" fill="none" stroke="#FF5A36" stroke-width="2.5" stroke-dasharray="5 5">
+    <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 634 142 L 694 142" fill="none" stroke="#10B981" stroke-width="2.5" stroke-dasharray="5 5">
+    <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.2s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Arrowheads -->
+  <polygon points="242,137 251,142 242,147" fill="#64748B"/>
+  <polygon points="450,137 459,142 450,147" fill="#FF5A36"/>
+  <polygon points="690,137 699,142 690,147" fill="#10B981"/>
+
+  <!-- STAGE 1: Raw Sources -->
+  <g>
+    <rect x="24" y="82" width="162" height="122" rx="10" fill="#161b22" stroke="#334155" stroke-width="1.5">
+      <animate attributeName="stroke" values="#64748B;#334155;#334155;#334155;#64748B" keyTimes="0;0.25;0.5;0.75;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="36" y="94" width="66" height="18" rx="4" fill="#1e293b"/>
+    <text x="69" y="106" text-anchor="middle" fill="#94a3b8" font-family="DejaVu Sans Mono, monospace" font-size="9.5" font-weight="bold">SOURCES</text>
+    <text x="36" y="132" fill="#f1f5f9" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold">Raw Messy Data</text>
+    <text x="36" y="152" fill="#94a3b8" font-family="DejaVu Sans Mono, monospace" font-size="10">• APIs / JSON / CSV</text>
+    <text x="36" y="169" fill="#94a3b8" font-family="DejaVu Sans Mono, monospace" font-size="10">• AWS S3 / Azure Blob</text>
+    <text x="36" y="186" fill="#94a3b8" font-family="DejaVu Sans Mono, monospace" font-size="10">• Duplicates &amp; Nulls</text>
+  </g>
+
+  <!-- STAGE 2: Bronze -> Silver Pipeline -->
+  <g>
+    <rect x="248" y="82" width="178" height="122" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5">
+      <animate attributeName="stroke" values="#30363d;#FF3621;#FF3621;#30363d;#30363d" keyTimes="0;0.22;0.52;0.65;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="260" y="94" width="118" height="18" rx="4" fill="#FF3621" fill-opacity="0.2"/>
+    <text x="319" y="106" text-anchor="middle" fill="#FF7A45" font-family="DejaVu Sans Mono, monospace" font-size="9.5" font-weight="bold">BRONZE -&gt; SILVER</text>
+    <text x="260" y="132" fill="#f8fafc" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold">Production ETL</text>
+    <text x="260" y="152" fill="#cbd5e1" font-family="DejaVu Sans Mono, monospace" font-size="10">• Databricks / PySpark</text>
+    <text x="260" y="169" fill="#cbd5e1" font-family="DejaVu Sans Mono, monospace" font-size="10">• Dedupe &amp; Schema Fix</text>
+    <text x="260" y="186" fill="#cbd5e1" font-family="DejaVu Sans Mono, monospace" font-size="10">• Data Quality Gates</text>
+  </g>
+
+  <!-- STAGE 3: Gold / Data Modelling -->
+  <g>
+    <rect x="456" y="82" width="178" height="122" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5">
+      <animate attributeName="stroke" values="#30363d;#30363d;#FF3621;#FF3621;#30363d" keyTimes="0;0.45;0.55;0.82;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="468" y="94" width="112" height="18" rx="4" fill="#38BDF8" fill-opacity="0.18"/>
+    <text x="524" y="106" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="9.5" font-weight="bold">GOLD MODELLING</text>
+    <text x="468" y="132" fill="#f8fafc" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold">Data Modelling</text>
+    <text x="468" y="152" fill="#cbd5e1" font-family="DejaVu Sans Mono, monospace" font-size="10">• Star Schema (Fact/Dim)</text>
+    <text x="468" y="169" fill="#cbd5e1" font-family="DejaVu Sans Mono, monospace" font-size="10">• dbt &amp; Unity Catalog</text>
+    <text x="468" y="186" fill="#cbd5e1" font-family="DejaVu Sans Mono, monospace" font-size="10">• Snowflake / Postgres</text>
+  </g>
+
+  <!-- STAGE 4: Analytics & AI Consumption -->
+  <g>
+    <rect x="696" y="82" width="160" height="122" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5">
+      <animate attributeName="stroke" values="#30363d;#30363d;#30363d;#10B981;#30363d" keyTimes="0;0.5;0.74;0.88;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="708" y="94" width="90" height="18" rx="4" fill="#10B981" fill-opacity="0.2"/>
+    <text x="753" y="106" text-anchor="middle" fill="#34D399" font-family="DejaVu Sans Mono, monospace" font-size="9.5" font-weight="bold">READY TABLES</text>
+    <text x="708" y="132" fill="#f8fafc" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold">Business Value</text>
+    <text x="708" y="152" fill="#a7f3d0" font-family="DejaVu Sans Mono, monospace" font-size="10">• Power BI Reports</text>
+    <text x="708" y="169" fill="#a7f3d0" font-family="DejaVu Sans Mono, monospace" font-size="10">• Trusted KPIs</text>
+    <text x="708" y="186" fill="#a7f3d0" font-family="DejaVu Sans Mono, monospace" font-size="10">• ML / AI Features</text>
+  </g>
+
+  <!-- Animated Data Packets Moving Across the Pipeline (5s synchronized cycle) -->
+  <circle r="5" fill="#94A3B8" filter="url(#glowOrange)">
+    <animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1;1;1" keyTimes="0;0.24;0.9;1" calcMode="linear" path="M 186 142 L 246 142"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.22;0.25;1" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="5.5" fill="#FF3621" filter="url(#glowOrange)">
+    <animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.42;0.58;1" calcMode="linear" path="M 426 142 L 454 142"/>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.41;0.44;0.56;0.59;1" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="5.5" fill="#10B981" filter="url(#glowGreen)">
+    <animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.70;0.88;1" calcMode="linear" path="M 634 142 L 694 142"/>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.69;0.73;0.86;0.92" dur="5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Bottom Progress Bar & Status Footer -->
+  <rect x="24" y="238" width="832" height="6" rx="3" fill="#1e293b"/>
+  <rect x="24" y="238" width="220" height="6" rx="3" fill="url(#accentGrad)">
+    <animate attributeName="width" values="0;220;480;832;832" keyTimes="0;0.25;0.55;0.88;1" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="24" y="264" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="10.5">STATUS: Ingestion -&gt; Deduplication -&gt; Star Schema -&gt; Verified Gold Layer</text>
+  <text x="856" y="264" text-anchor="end" fill="#34D399" font-family="DejaVu Sans Mono, monospace" font-size="10.5" font-weight="bold">0 DUPLICATES · SLA MET</text>
+</svg>
