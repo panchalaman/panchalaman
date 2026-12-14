@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 84" width="880" height="84" role="img" aria-label="Aman Panchal Footer">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#141923"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="fWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF3621" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#FF7A45" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FF3621" stop-opacity="0.25"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="1" y="1" width="878" height="82" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="82" rx="12" fill="url(#fBg)" stroke="#30363d" stroke-width="1.2"/>
+  <g clip-path="url(#fClip)">
+    <path d="M 0 34 Q 110 14 220 34 T 440 34 T 660 34 T 880 34 T 1100 34 T 1320 34 T 1540 34 T 1760 34 L 1760 0 L 0 0 Z" fill="url(#fWave)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-440 0" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="0" cy="48" r="2.5" fill="#FF5A36">
+      <animate attributeName="cx" from="-10" to="890" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="440" y="54" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">Clean pipelines · Trusted tables · Always happy to talk data engineering</text>
+  </g>
+</svg>

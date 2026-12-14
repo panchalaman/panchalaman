@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-label="Aman Panchal - Data Engineer Header">
+  <defs>
+    <linearGradient id="hBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="60%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1a1215"/>
+    </linearGradient>
+    <linearGradient id="lavaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF3621"/>
+      <stop offset="100%" stop-color="#FF7A45"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF3621" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#FF7A45" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FF3621" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#FF3621" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.14"/>
+    </linearGradient>
+    <filter id="hGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="hGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+    <clipPath id="hClip">
+      <rect x="1" y="1" width="878" height="218" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main Card -->
+  <rect x="1" y="1" width="878" height="218" rx="14" fill="url(#hBg)" stroke="#30363d" stroke-width="1.5"/>
+
+  <g clip-path="url(#hClip)">
+    <!-- Subtle Grid -->
+    <rect x="1" y="1" width="878" height="218" fill="url(#hGrid)"/>
+
+    <!-- Ambient Glow Top-Right -->
+    <circle cx="760" cy="40" r="150" fill="#FF3621" opacity="0.06"/>
+
+    <!-- Seamless Animated Bottom Waves -->
+    <g>
+      <path d="M 0 178 Q 110 156 220 178 T 440 178 T 660 178 T 880 178 T 1100 178 T 1320 178 T 1540 178 T 1760 178 L 1760 225 L 0 225 Z" fill="url(#waveGrad2)">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-440 0" dur="10s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 0 188 Q 110 168 220 188 T 440 188 T 660 188 T 880 188 T 1100 188 T 1320 188 T 1540 188 T 1760 188 L 1760 225 L 0 225 Z" fill="url(#waveGrad1)">
+        <animateTransform attributeName="transform" type="translate" from="-440 0" to="0 0" dur="7s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Subtle Horizontal Data Stream Particles -->
+    <line x1="0" y1="162" x2="880" y2="162" stroke="#30363d" stroke-width="1" stroke-dasharray="3 6" opacity="0.5"/>
+    <circle cx="0" cy="162" r="2.8" fill="#FF5A36" filter="url(#hGlow)">
+      <animate attributeName="cx" from="-20" to="900" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="162" r="2.2" fill="#38BDF8" filter="url(#hGlow)">
+      <animate attributeName="cx" from="-20" to="900" begin="3s" dur="6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Top Status Badge -->
+    <rect x="36" y="24" width="388" height="24" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="52" cy="36" r="4" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="64" y="40" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600">OPEN TO ROLES · BERLIN, DE · REMOTE / HYBRID / RELOCATE</text>
+
+    <!-- Name & Accent Bar -->
+    <text x="36" y="96" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.5">Aman Panchal</text>
+    <rect x="36" y="108" width="96" height="4" rx="2" fill="url(#lavaGrad)">
+      <animate attributeName="width" values="96;150;96" dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Cycling Tagline (9s smooth loop, zero overlap) -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600">
+      <text x="36" y="138" fill="#FF7A45" opacity="1">
+        &gt; Data Engineer · Databricks · PySpark · Cloud &amp; DWH
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.29;0.33;1" dur="9s" repeatCount="indefinite"/>
+      </text>
+      <text x="36" y="138" fill="#38BDF8" opacity="0">
+        &gt; Turning messy raw data into clean, reliable tables
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.37;0.62;0.66;1" dur="9s" repeatCount="indefinite"/>
+      </text>
+      <text x="36" y="138" fill="#34D399" opacity="0">
+        &gt; Python · SQL · Azure · AWS · Snowflake · dbt · Power BI
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.66;0.70;0.95;0.99;1" dur="9s" repeatCount="indefinite"/>
+      </text>
+    </g>
+
+    <!-- Right-Side Animated Lakehouse Medallion Stack -->
+    <g transform="translate(615, 28)">
+      <!-- Container -->
+      <rect x="0" y="0" width="230" height="122" rx="12" fill="#161b22" fill-opacity="0.9" stroke="#30363d" stroke-width="1.2"/>
+      <text x="14" y="20" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700">LAKEHOUSE ARCHITECTURE</text>
+
+      <!-- Gold Layer (Top) -->
+      <rect x="14" y="30" width="202" height="24" rx="6" fill="#1e293b" stroke="#30363d" stroke-width="1.2">
+        <animate attributeName="stroke" values="#30363d;#30363d;#10B981;#10B981;#30363d" keyTimes="0;0.58;0.68;0.92;1" dur="5s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="28" cy="42" r="4" fill="#10B981">
+        <animate attributeName="opacity" values="0.35;0.35;1;1;0.35" keyTimes="0;0.58;0.68;0.92;1" dur="5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="40" y="46" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">GOLD   · Star Schema &amp; BI</text>
+
+      <!-- Silver Layer (Middle) -->
+      <rect x="14" y="60" width="202" height="24" rx="6" fill="#1e293b" stroke="#30363d" stroke-width="1.2">
+        <animate attributeName="stroke" values="#30363d;#38BDF8;#38BDF8;#30363d;#30363d" keyTimes="0;0.32;0.62;0.70;1" dur="5s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="28" cy="72" r="4" fill="#38BDF8">
+        <animate attributeName="opacity" values="0.35;1;1;0.35;0.35" keyTimes="0;0.32;0.62;0.70;1" dur="5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="40" y="76" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">SILVER · Cleaned &amp; Tested</text>
+
+      <!-- Bronze Layer (Bottom) -->
+      <rect x="14" y="90" width="202" height="24" rx="6" fill="#1e293b" stroke="#30363d" stroke-width="1.2">
+        <animate attributeName="stroke" values="#FF3621;#FF3621;#30363d;#30363d;#FF3621" keyTimes="0;0.30;0.38;0.95;1" dur="5s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="28" cy="102" r="4" fill="#FF5A36">
+        <animate attributeName="opacity" values="1;1;0.35;0.35;1" keyTimes="0;0.30;0.38;0.95;1" dur="5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="40" y="106" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">BRONZE · Raw Cloud Ingest</text>
+    </g>
+
+    <!-- Bottom Right Subtle Note -->
+    <text x="844" y="202" text-anchor="end" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" opacity="0.85">English (Fluent) · German (B2) · B.Sc. Data Science &amp; AI</text>
+  </g>
+</svg>

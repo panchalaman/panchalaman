@@ -20,31 +20,27 @@
     </pattern>
   </defs>
 
-  <!-- Card Background -->
   <rect x="1" y="1" width="878" height="268" rx="14" fill="url(#bgGrad2)" stroke="#30363d" stroke-width="1.5"/>
   <rect x="1" y="1" width="878" height="268" rx="14" fill="url(#grid2)"/>
 
-  <!-- Header Bar -->
   <rect x="1" y="1" width="878" height="38" rx="14" fill="#161b22"/>
   <rect x="1" y="24" width="878" height="15" fill="#161b22"/>
   <line x1="1" y1="39" x2="879" y2="39" stroke="#30363d" stroke-width="1"/>
   <circle cx="22" cy="20" r="5" fill="#FF5F56"/>
   <circle cx="38" cy="20" r="5" fill="#FFBD2E"/>
   <circle cx="54" cy="20" r="5" fill="#27C93F"/>
-  <text x="74" y="24" fill="#e6edf3" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="12" font-weight="bold">HOW I WORK WITH TEAMS · SHARED OWNERSHIP</text>
+  <text x="74" y="24" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">HOW I WORK WITH TEAMS · SHARED OWNERSHIP</text>
 
   <circle cx="748" cy="20" r="4" fill="#38BDF8">
     <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
   </circle>
-  <text x="759" y="24" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="11">COLLAB · 5s LOOP</text>
+  <text x="759" y="24" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">COLLAB · 5s LOOP</text>
 
-  <!-- Bidirectional Connection Lines -->
   <path d="M 234 94 C 295 94, 305 138, 354 138" fill="none" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="4 4"/>
   <path d="M 234 196 C 295 196, 305 154, 354 154" fill="none" stroke="#A855F7" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="4 4"/>
   <path d="M 646 94 C 585 94, 575 138, 526 138" fill="none" stroke="#F59E0B" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="4 4"/>
   <path d="M 646 196 C 585 196, 575 154, 526 154" fill="none" stroke="#10B981" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="4 4"/>
 
-  <!-- Animated Bidirectional Pulses -->
   <circle r="4.5" fill="#38BDF8" filter="url(#glowSoft)">
     <animateMotion dur="5s" repeatCount="indefinite" path="M 234 94 C 295 94, 305 138, 354 138"/>
   </circle>
@@ -73,39 +69,33 @@
     <animateMotion dur="5s" begin="3.7s" repeatCount="indefinite" path="M 526 154 C 575 154, 585 196, 646 196"/>
   </circle>
 
-  <!-- Node 1: Top-Left -->
   <rect x="28" y="62" width="206" height="64" rx="10" fill="#161b22" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.4"/>
-  <text x="42" y="85" fill="#38BDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">Engineering &amp; Cloud</text>
-  <text x="42" y="104" fill="#94a3b8" font-family="DejaVu Sans Mono, monospace" font-size="9.5">Code reviews, Git, CI/CD</text>
-  <text x="42" y="118" fill="#94a3b8" font-family="DejaVu Sans Mono, monospace" font-size="9.5">Clean schemas &amp; contracts</text>
+  <text x="42" y="85" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Engineering &amp; Cloud</text>
+  <text x="42" y="104" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Code reviews, Git, CI/CD</text>
+  <text x="42" y="118" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Clean schemas &amp; contracts</text>
 
-  <!-- Node 2: Bottom-Left -->
   <rect x="28" y="164" width="206" height="64" rx="10" fill="#161b22" stroke="#A855F7" stroke-opacity="0.6" stroke-width="1.4"/>
-  <text x="42" y="187" fill="#C084FC" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">Data Science &amp; AI</text>
-  <text x="42" y="206" fill="#94a3b8" font-family="DejaVu Sans Mono, monospace" font-size="9.5">ML-ready feature tables</text>
-  <text x="42" y="220" fill="#94a3b8" font-family="DejaVu Sans Mono, monospace" font-size="9.5">Reliable historical grain</text>
+  <text x="42" y="187" fill="#C084FC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Data Science &amp; AI</text>
+  <text x="42" y="206" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">ML-ready feature tables</text>
+  <text x="42" y="220" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Reliable historical grain</text>
 
-  <!-- Node 3: Top-Right -->
   <rect x="646" y="62" width="206" height="64" rx="10" fill="#161b22" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1.4"/>
-  <text x="660" y="85" fill="#FBBF24" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">Business &amp; Stakeholders</text>
-  <text x="660" y="104" fill="#94a3b8" font-family="DejaVu Sans Mono, monospace" font-size="9.5">Ask twice before modelling</text>
-  <text x="660" y="118" fill="#94a3b8" font-family="DejaVu Sans Mono, monospace" font-size="9.5">Plain-language updates</text>
+  <text x="660" y="85" fill="#FBBF24" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Business &amp; Stakeholders</text>
+  <text x="660" y="104" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Ask twice before modelling</text>
+  <text x="660" y="118" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Plain-language updates</text>
 
-  <!-- Node 4: Bottom-Right -->
   <rect x="646" y="164" width="206" height="64" rx="10" fill="#161b22" stroke="#10B981" stroke-opacity="0.6" stroke-width="1.4"/>
-  <text x="660" y="187" fill="#34D399" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">BI &amp; Analytics</text>
-  <text x="660" y="206" fill="#94a3b8" font-family="DejaVu Sans Mono, monospace" font-size="9.5">Consistent KPI definitions</text>
-  <text x="660" y="220" fill="#94a3b8" font-family="DejaVu Sans Mono, monospace" font-size="9.5">Fast Power BI / SQL marts</text>
+  <text x="660" y="187" fill="#34D399" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">BI &amp; Analytics</text>
+  <text x="660" y="206" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Consistent KPI definitions</text>
+  <text x="660" y="220" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Fast Power BI / SQL marts</text>
 
-  <!-- Center Hub -->
   <rect x="348" y="100" width="184" height="92" rx="14" fill="#FF3621" fill-opacity="0.12" stroke="url(#centerGrad)" stroke-width="2">
     <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="2.5s" repeatCount="indefinite"/>
   </rect>
   <rect x="354" y="106" width="172" height="80" rx="10" fill="#161b22"/>
-  <text x="440" y="133" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold">AMAN PANCHAL</text>
-  <text x="440" y="151" text-anchor="middle" fill="#FF7A45" font-family="DejaVu Sans Mono, monospace" font-size="10.5" font-weight="bold">DATA ENGINEER</text>
-  <text x="440" y="170" text-anchor="middle" fill="#cbd5e1" font-family="DejaVu Sans Mono, monospace" font-size="9.5">Bridge Between Data &amp; Teams</text>
+  <text x="440" y="133" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">AMAN PANCHAL</text>
+  <text x="440" y="151" text-anchor="middle" fill="#FF7A45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">DATA ENGINEER</text>
+  <text x="440" y="170" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">Bridge Between Data &amp; Teams</text>
 
-  <!-- Footer Note -->
-  <text x="440" y="254" text-anchor="middle" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="10.5">Clear Documentation  ·  Fast Debugging  ·  English (Fluent) &amp; German (B2)</text>
+  <text x="440" y="254" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Clear Documentation  ·  Fast Debugging  ·  English (Fluent) &amp; German (B2)</text>
 </svg>
